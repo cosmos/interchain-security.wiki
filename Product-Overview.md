@@ -34,6 +34,7 @@ TBA
 
 ## Onboarding material
 
+- If you want to start a consumer chain, checkout the [consumer chain guide](TBA). 
 - For an overview of the Interchain Security protocol, see the [Overview and Basic Concepts](https://github.com/cosmos/ibc/blob/main/spec/app/ics-028-cross-chain-validation/overview_and_basic_concepts.md) section of the specification.
 - If you are an Informal employee, [here](https://github.com/informalsystems/protocol-design/blob/main/knowledge-base/ibc.md) you can find a list of IBC onboarding materials. 
 
