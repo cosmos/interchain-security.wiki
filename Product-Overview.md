@@ -31,6 +31,7 @@ TBA
 ## Planned work
 
 - Project board: https://github.com/orgs/cosmos/projects/25.
+- Specification work: https://github.com/orgs/cosmos/projects/25/views/10
 
 ## Onboarding material
 
