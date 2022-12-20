@@ -1,6 +1,6 @@
 Hi Cosmonauts !
 
-This discussion is dedicated to offering answers to frequently asked questions.
+This page is dedicated to offering answers to frequently asked questions.
 
 ## How does slashing work in Interchain Security?
 
