@@ -14,4 +14,8 @@ Note that validators get jailed on the provider if they misbehave on any consume
 
 ## How does reward distribution work in Interchain Security?
 
-Reward distribution is simple. The block rewards are collecting on every consumer and from time to time are sent to the provider’s distribution module via an IBC transfer. Once transferred, these rewards act as provider block rewards for the block in which the transfer was received, which means that they are distributed to the validators of that block. Note that there is some inaccuracy, but by having frequent IBC transfers, it is negligible. 
+Reward distribution is simple. The block rewards are collecting on every consumer and from time to time are sent to the provider’s distribution module via an IBC transfer. Once transferred, these rewards act as provider block rewards for the block in which the transfer was received, which means that they are distributed to the validators of that block. Note that there is some inaccuracy, but by having frequent IBC transfers, it is negligible.
+
+## What are the different time-related parameters in Interchain Security?
+
+TBA https://github.com/cosmos/interchain-security/issues/396
