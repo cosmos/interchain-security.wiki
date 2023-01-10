@@ -18,4 +18,4 @@ Reward distribution is simple. The block rewards are collecting on every consume
 
 ## What are the different time-related parameters in Interchain Security?
 
-TBA https://github.com/cosmos/interchain-security/issues/396
+See https://github.com/cosmos/interchain-security/blob/main/docs/params.md#time-based-parameters. 
