@@ -18,4 +18,12 @@ Reward distribution is simple. The block rewards are collecting on every consume
 
 ## What are the different time-related parameters in Interchain Security?
 
-See https://github.com/cosmos/interchain-security/blob/main/docs/params.md#time-based-parameters. 
+See https://github.com/cosmos/interchain-security/blob/main/docs/params.md#time-based-parameters.
+
+## For a normal consumer, the CCV module acts as the staking module. Why does a democracy consumer app have both a CCV and staking module?
+
+For a democracy consumer, the consumer CCV module acts as a staking module for block production, i.e., keeps track of validators and their power when voting for new blocks. The gov-staking module is to keep track of representatives and their power when voting on governance.
+
+## Why does this repo maintain example (dummy) apps for both a normal consumer and democracy consumer?
+
+A democracy consumer has extra modules needed by the chain to have its own native token used for governance.
