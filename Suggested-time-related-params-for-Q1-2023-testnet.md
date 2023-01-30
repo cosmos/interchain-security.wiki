@@ -33,7 +33,7 @@ Note: Suggested params for validating scenarios like a "jailing attack" will be 
 ### Triggering CCVTimeoutPeriod
 - `ProviderUnbondingPeriod`: 2 days or default
 - `ConsumerUnbondingPeriod`: 1 day or default
-- `TrustingPeriodFraction`: [default](https://github.com/cosmos/interchain-security/blob/e6e26f38bdbcca5169b28fc9a261570ddaa8adf8/x/ccv/provider/types/params.go#L22)n
+- `TrustingPeriodFraction`: [default](https://github.com/cosmos/interchain-security/blob/e6e26f38bdbcca5169b28fc9a261570ddaa8adf8/x/ccv/provider/types/params.go#L22)
 - `CCVTimeoutPeriod`: 1 hour, this timeout will trigger if relayers are stopped after channel initialization has completed
 - `InitTimeoutPeriod`: 1 day or default
 - `VscTimeoutPeriod`: 2 days or default
