@@ -13,28 +13,28 @@ Note: Suggested params for validating scenarios like a "jailing attack" will be 
 
 ### Triggering InitTimeoutPeriod
 
-- `ProviderUnbondingPeriod`: 2 days or default
-- `ConsumerUnbondingPeriod`: 1 day or default
+- `ProviderUnbondingPeriod`: 2 days
+- `ConsumerUnbondingPeriod`: 1 day
 - `TrustingPeriodFraction`: [default](https://github.com/cosmos/interchain-security/blob/e6e26f38bdbcca5169b28fc9a261570ddaa8adf8/x/ccv/provider/types/params.go#L22)
-- `CCVTimeoutPeriod`: 1 day or default
+- `CCVTimeoutPeriod`: 1 day 
 - `InitTimeoutPeriod`: 1 hour, this timeout will trigger if channel initialization is not completed in 1 hour 
-- `VscTimeoutPeriod`: 2 days or default
-- ... other params can be default
+- `VscTimeoutPeriod`: 2 days 
+- ... other params can be whatever
 
 ### Triggering VscTimeoutPeriod
-- `ProviderUnbondingPeriod`: 2 days or default
-- `ConsumerUnbondingPeriod`: 1 day or default
+- `ProviderUnbondingPeriod`: 2 days 
+- `ConsumerUnbondingPeriod`: 1 day 
 - `TrustingPeriodFraction`: [default](https://github.com/cosmos/interchain-security/blob/e6e26f38bdbcca5169b28fc9a261570ddaa8adf8/x/ccv/provider/types/params.go#L22)
-- `CCVTimeoutPeriod`: 1 day or default
-- `InitTimeoutPeriod`: 1 day or default
+- `CCVTimeoutPeriod`: 1 day 
+- `InitTimeoutPeriod`: 1 day 
 - `VscTimeoutPeriod`: 1 hour, this timeout will trigger since value is less than `ConsumerUnbondingPeriod` and other timeouts. No need to stop relayers
-- ... other params can be default
+- ... other params can be whatever
 
 ### Triggering CCVTimeoutPeriod
-- `ProviderUnbondingPeriod`: 2 days or default
-- `ConsumerUnbondingPeriod`: 1 day or default
+- `ProviderUnbondingPeriod`: 2 days 
+- `ConsumerUnbondingPeriod`: 1 day 
 - `TrustingPeriodFraction`: [default](https://github.com/cosmos/interchain-security/blob/e6e26f38bdbcca5169b28fc9a261570ddaa8adf8/x/ccv/provider/types/params.go#L22)
 - `CCVTimeoutPeriod`: 1 hour, this timeout will trigger if relayers are stopped after channel initialization has completed
-- `InitTimeoutPeriod`: 1 day or default
-- `VscTimeoutPeriod`: 2 days or default
-- ... other params can be default
+- `InitTimeoutPeriod`: 1 day 
+- `VscTimeoutPeriod`: 2 days 
+- ... other params can be whatever
