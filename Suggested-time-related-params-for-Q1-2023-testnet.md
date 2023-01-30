@@ -3,9 +3,9 @@ See [params.md](https://github.com/cosmos/interchain-security/blob/main/docs/par
 ## Test timeout scenarios
 
 The testnet will validate the behavior of 3 timeout related scenarios:
-- Test the `init_timeout_period` (the consumer-addition proposal passes, but no validators ever start the chain)
-- Test the `vsc_timeout_period` (the relayer stops after a few VSCPackets are relayed)
-- Test the `ccv_timeout_period` (the relayer stops but is started again before hitting the `vsc_timeout_period`) 
+- Test the `init_timeout_period` 
+- Test the `vsc_timeout_period` 
+- Test the `ccv_timeout_period` 
 
 Note: Suggested params for validating scenarios like a "jailing attack" will be communicated elsewhere.
 
